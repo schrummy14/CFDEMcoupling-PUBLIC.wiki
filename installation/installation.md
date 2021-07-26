@@ -81,6 +81,7 @@ This may not be needed but is a prerequrement to CFDEM.
 ```bash
 cd ~/Programs/LIGGGHTS
 git clone git://github.com/CFDEMproject/LPP.git lpp
+```
 
 ## Building CFDEM
 
