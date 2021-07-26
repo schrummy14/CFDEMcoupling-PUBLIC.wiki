@@ -1,5 +1,9 @@
 
-# Welcome to the CFDEMcoupling-PUBLIC wiki!
+# Welcome to the CFDEMcoupling-PUBLIC wiki
+
+## Table of Contents
+
+[Installation](installation/installation.md)
 
 Large todo list.
 
@@ -11,7 +15,7 @@ Large todo list.
 
 [ ] Tutorial on how to run one of the original examples
 
-[ ] Tutorial on how to run flexible fiber coulping (single fiber in wind)
+[ ] Tutorial on how to run flexible fiber coupling (single fiber in wind)
 
 [ ] Tutorial on how to run the cleaning shoe (meshing to single simulations to full coupling)
 
