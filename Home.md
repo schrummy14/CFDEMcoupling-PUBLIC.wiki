@@ -3,7 +3,7 @@
 
 ## Table of Contents
 
-[Installation](installation.md)
+[Installation](./installation.md)
 
 Large todo list.
 
