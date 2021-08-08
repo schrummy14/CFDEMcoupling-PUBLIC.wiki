@@ -3,7 +3,7 @@
 
 ## Table of Contents
 
-[Installation](installation)
+[Installation](installation/installation)
 
 [[Installation2 | installation]]
 
