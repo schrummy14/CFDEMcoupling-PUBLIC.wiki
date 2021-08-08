@@ -5,6 +5,8 @@
 
 [Installation](./installation.md)
 
+[[Installation2 | ./installation.md]]
+
 Large todo list.
 
 [ ] Tutorial on how to install OpenFOAM 5.x
