@@ -5,7 +5,7 @@
 
 [Installation](./installation.md)
 
-[[Installation2 | ./installation.md]]
+[[Installation2 | installation.md]]
 
 Large todo list.
 
