@@ -2,6 +2,8 @@
 
 The original instructions can be found at the following [link](https://www.cfdem.com/media/CFDEM/docu/CFDEMcoupling_Manual.html).
 
+[Home](Home)
+
 ## Prerequisites
 
 The git software is highly recommended to download and update CFDEM.
