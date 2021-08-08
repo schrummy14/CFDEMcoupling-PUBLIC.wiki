@@ -5,8 +5,6 @@
 
 [Installation](installation/installation)
 
-[[Installation2 | installation]]
-
 Large todo list.
 
 [ ] Tutorial on how to install OpenFOAM 5.x
