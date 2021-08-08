@@ -3,9 +3,9 @@
 
 ## Table of Contents
 
-[Installation](./installation.md)
+[Installation](installation)
 
-[[Installation2 | installation.md]]
+[[Installation2 | installation]]
 
 Large todo list.
 
