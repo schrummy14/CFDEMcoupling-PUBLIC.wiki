@@ -3,7 +3,7 @@
 
 ## Table of Contents
 
-[Installation](installation/installation.md)
+[Installation](installation.md)
 
 Large todo list.
 
@@ -18,4 +18,3 @@ Large todo list.
 [ ] Tutorial on how to run flexible fiber coupling (single fiber in wind)
 
 [ ] Tutorial on how to run the cleaning shoe (meshing to single simulations to full coupling)
-
