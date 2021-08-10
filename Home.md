@@ -3,7 +3,8 @@
 
 ## Table of Contents
 
-[Installation](installation)
+[Installation](installation)  
+[Tutorial](tutorial)
 
 Large todo list.
 

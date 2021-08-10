@@ -23,7 +23,7 @@ This tutorial simulates four fibers inside a confined tube. The void fraction is
 This tutorial can be run immediantly by issuing the command
 
 ```bash
-./Allrun
+./Allrun.sh
 ```
 
 ## Building the Mesh
