@@ -61,7 +61,8 @@ If your environment is set up correctly and you have the needed binaries and hea
 ```bash
 ./Allwmake
 ```
-If you experience any build errors, please check the linked page to go over the detailed instructions. 
+
+If you experience any build errors, please check the linked page to go over the detailed instructions.
 
 ## Building LIGGGHTS
 
@@ -75,7 +76,7 @@ cd src
 make -j4 auto
 ```
 
-NOTE: You may switch out the "4" with the number of phyiscal cpu cores your computer has. 
+NOTE: You may switch out the "4" with the number of phyiscal cpu cores your computer has.
 
 ## Building LPP
 
