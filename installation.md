@@ -31,7 +31,7 @@ To have CFDEM run, you will need both LIGGGHTS and OpenFOAM-5.x.
 cd $HOME
 mkdir -p Programs/CFDEM
 cd Programs/CFDEM
-git clone https://github.com/schrummy14/CFDEMcoupling-PUBLIC.git CFDEM coupling-PUBLIC-5.x
+git clone --recurse-submodules git@github.com:schrummy14/CFDEMcoupling-PUBLIC.git CFDEMcoupling-PUBLIC-5.x
 cd ..
 mkdir LIGGGHTS
 cd LIGGGHTS
@@ -42,6 +42,8 @@ cd OpenFOAM
 git clone https://github.com/OpenFOAM/OpenFOAM-5.x
 git clone https://github.com/OpenFOAM/Thirdparty-5.x
 ```
+
+Note: If you wish to make edits to the wiki submodule, you will need to checkout the master branch.
 
 ## Building OpenFOAM-5.x
 
