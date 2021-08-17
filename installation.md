@@ -103,6 +103,7 @@ Open the bashrc file and add the following lines (or edit your file to your liki
 ```text
 #================================================#
 #- source cfdem env vars
+export WM_NCOMPPROCS=4
 export CFDEM_VERSION=PUBLIC
 export CFDEM_PROJECT_DIR=$HOME/Programs/CFDEM/CFDEMcoupling-$CFDEM_VERSION-$WM_PROJECT_VERSION
 export CFDEM_PROJECT_USER_DIR=$HOME/Programs/CFDEM/$LOGNAME-$CFDEM_VERSION-$WM_PROJECT_VERSION
