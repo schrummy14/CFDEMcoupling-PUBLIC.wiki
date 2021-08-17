@@ -118,6 +118,6 @@ export CFDEM_LPP_DIR=$HOME/Programs/LIGGGHTS/lpp/src
 Now source the bash file and build cfdem
 
 ```bash
-source .bashrc
+source bashrc
 cfdemCompCFDEMall
 ```
