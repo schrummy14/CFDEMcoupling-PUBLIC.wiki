@@ -48,6 +48,8 @@ The complete DEM run is contained in the file:
 in.liggghts_run
 ```
 
+You will need to create the post directory as the input file does not do this for you.
+
 Four fibers are inserted into the box in a random orientation and in a random location inside of the box with a initial velocity of (0, 0, -1.0) m/s.
 
 Output is recorded every 10,000 steps (100 ns). The following properties are recorded:
